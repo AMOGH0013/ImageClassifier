@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IMAGE CLASSIFICATION with YOLOv8m</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 50px; }
+    input { margin: 20px; }
+    #result { font-size: 20px; font-weight: bold; color: blue; }
+  </style>
+</head>
+<body>
+  <h1>Upload an Image for Classification</h1>
+  <input type="file" id="fileInput" accept="image/*" />
+  <button onclick="uploadImage()">Upload & Classify</button>
+  <p id="result"></p>
+
+  <!-- point at the static mount -->
+  <script src="/static/script.js"></script>
+</body>
+</html>
